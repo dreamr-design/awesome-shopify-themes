@@ -18,8 +18,14 @@ A theme gives you a finished website to start from: pick one, put in your own wo
 
 ## Contents
 
+- [Business and landing pages](#business-and-landing-pages)
 - [Shops](#shops)
 - [Contributing](#contributing)
+
+## Business and landing pages
+
+- [Bramblecut](https://github.com/dreamr-design/farm-csa-shopify) - A small organic farm: CSA farm-share boxes, farm stand, farm dinners.
+- [Brasswick](https://github.com/dreamr-design/coffee-roaster-shopify) - A specialty coffee roaster.
 
 ## Shops
 
