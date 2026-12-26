@@ -28,6 +28,7 @@ A theme gives you a finished website to start from: pick one, put in your own wo
 - [Brasswick](https://github.com/dreamr-design/brasswick-shopify) - A specialty coffee roaster.
 - [Merrow](https://github.com/dreamr-design/merrow-shopify) - A luxury real estate brokerage: listings, services, fees.
 - [Otterlight](https://github.com/dreamr-design/otterlight-shopify) - A modern dental clinic: calm, friendly, treatment plans.
+- [Surgehall](https://github.com/dreamr-design/surgehall-shopify) - A high-energy fitness studio: classes, coaching, memberships.
 
 ## Shops
 
